@@ -13,6 +13,15 @@ Location: `projects/bike-sales-dashboard/`
 
 This project explores customer purchasing behavior for bikes using Excel-based data cleaning, PivotTables, charts, and slicers.
 
+### 2) AI Analytics Lab (Python, Pandas, Streamlit, OpenAI API)
+
+[Source code and setup](projects/ai-analytics-lab/) — independent prototype, live deployment and API testing pending.
+
+- CSV/XLSX profiling and data quality reports
+- Interactive KPI and grouped revenue charts
+- AI-generated business insights, SQL and Python on synthetic sample data
+- Read-only SQLite query execution and cleaned CSV export
+
 ## Skills
 - Excel
 - Data cleaning and validation
